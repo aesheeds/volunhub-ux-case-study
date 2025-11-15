@@ -3,7 +3,7 @@
 This repository hosts a public landing page that embeds the VolunHub UX case study PDF.
 
 ## Quick links
-- Landing page: `index.html`
+- Landing page: https://aesheeds.github.io/volunhub-ux-case-study/
 - Case study PDF: `assets/volunhub-ui-ux-design.pdf`
 
 ## Contact
